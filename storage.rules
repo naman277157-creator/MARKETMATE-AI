@@ -1,0 +1,9 @@
+// Product photos and generated videos are served through the authenticated API.
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{object=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.firebase/
+.env*
+!.env.example
+firebase-debug*.log
+firestore-debug.log
+ui-debug.log
+playwright-report/
+/MarketMate AI_ Problem Statement Brief (1).pdf
